@@ -67,7 +67,7 @@ first.station <- available.stations[1]
 
 viz <- list(
   title = "CRUTEM4 Temperature Sensor Stations",
-  source = 'https://github.com/biplab-sutradhar/climate-change-sensor-stations/blob/main/figure-stations.R',
+  source = 'https://github.com/ANAMASGARD/climate-change-sensor-stations/blob/main/figure-stations.R',
   stationMap = ggplot() +
     ggtitle("Map of all stations – click a square to zoom") +
     theme_animint(width = 720) +
