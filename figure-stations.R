@@ -159,5 +159,4 @@ viz <- list(
   )
 )
 
-
-animint2dir(viz, out.dir = "figurestations")
+animint2pages(viz, "climate-change-sensor-stations-pages")
