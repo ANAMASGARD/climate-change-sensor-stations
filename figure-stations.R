@@ -159,4 +159,4 @@ viz <- list(
   )
 )
 
-animint2pages(viz, "climate-change-sensor-stations")
+animint2pages(viz, "climate-change-sensor-stations-pages")
